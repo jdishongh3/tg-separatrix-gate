@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg-separatrix-gate"
+version = "1.2.0"
+description = "Zero-dependency O(1) MCP tropical separatrix gate, multi-agent collusion coordinator, differential BFS fuzzer, and ratcheted RFC-6962 ledger."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Jacob Dishongh (TrajectoryGate)"}
+]
+dependencies = []
+
+[project.scripts]
+tg-separatrix-gate = "tg_separatrix_gate.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tg_separatrix_gate*"]
